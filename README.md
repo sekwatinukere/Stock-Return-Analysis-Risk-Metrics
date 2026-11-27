@@ -1,4 +1,4 @@
-# -Stock-Return-Analysis-Risk-Metrics
+# Stock-Return-Analysis-Risk-Metrics
 
 
 Python toolkit for analysing historical share returns (JSE or US equities): return distributions, volatility, drawdowns, Value at Risk, and formal tests of whether returns are normal.
