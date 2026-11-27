@@ -1,5 +1,4 @@
-# Stock-Return-Analysis-Risk-Metrics
-
+# Stock Return Analysis & Risk Metrics
 
 Python toolkit for analysing historical share returns (JSE or US equities): return distributions, volatility, drawdowns, Value at Risk, and formal tests of whether returns are normal.
 
@@ -48,8 +47,13 @@ requirements.txt
 
 ## Key finding
 
-> **Fill in after running on your real data.**
-> On the bundled *simulated* demo data (fat-tailed, volatility-clustered by construction), every normality test rejected normality, excess kurtosis was 3.1 to 7.0, and 99% parametric VaR was breached more often than expected (1.45 to 1.60% of days vs 1%) while historical VaR was broadly on target. Whether real JSE/US shares behave the same way is what this project is for: see `REPORT.md` for the method and a template for your results.
+On the bundled **simulated** demo data (fat-tailed and volatility-clustered by construction):
+
+- Normality was rejected for every series (Jarque-Bera, Shapiro-Wilk, Kolmogorov-Smirnov), with excess kurtosis of 3.1 to 7.0.
+- 99% parametric VaR was lower than historical VaR for all four stocks and was breached on 1.45% to 1.60% of days against an expected 1%. It failed the Kupiec test for two of four stocks.
+- Historical 99% VaR stayed close to target (1.0% to 1.4% exceptions) and passed the Kupiec test for all four.
+
+These figures test the pipeline; they are not market findings. Run the script on real JSE or US tickers to see whether the pattern holds. Full details are in `REPORT.md`.
 
 ## Caveats
 
